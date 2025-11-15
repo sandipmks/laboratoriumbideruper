@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorium BIDER - FEB Universitas Pertamina</title>
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Memuat font Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Menerapkan font Inter ke seluruh halaman */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Menambahkan efek smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+    
+    <!-- Konfigurasi kustom Tailwind (jika diperlukan) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'pertamina-blue': '#003882',
+                        'pertamina-red': '#E3182D',
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header / Navigasi -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-pertamina-blue">
+                Laboratorium BIDER
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#tentang" class="text-gray-600 hover:text-pertamina-blue transition duration-300">Tentang Kami</a>
+                <a href="#fasilitas" class="text-gray-600 hover:text-pertamina-blue transition duration-300">Fasilitas</a>
+                <a href="#showcase" class="text-gray-600 hover:text-pertamina-blue transition duration-300">Karya Mahasiswa</a>
+                <a href="#kunjungan" class="text-gray-600 hover:text-pertamina-blue transition duration-300">Kunjungan</a>
+            </div>
+            <div class="md:hidden">
+                <!-- Tombol menu mobile (dapat ditambahkan fungsionalitasnya) -->
+                <button class="text-gray-600 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Bagian Utama -->
+    <main>
+        <!-- 1. Hero / Penyambutan Awal -->
+        <section class="bg-pertamina-blue text-white" style="background-image: linear-gradient(rgba(0, 56, 130, 0.85), rgba(0, 56, 130, 0.85)), url('https://placehold.co/1600x800/e2e8f0/64748b?text=FEB+Universitas+Pertamina'); background-size: cover; background-position: center;">
+            <div class="container mx-auto px-6 py-24 text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Selamat Datang di Laboratorium BIDER</h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-8">Business and Development Research - Fakultas Ekonomi dan Bisnis Universitas Pertamina</p>
+                <a href="#tentang" class="bg-white text-pertamina-blue font-semibold py-3 px-6 rounded-lg shadow-lg hover:bg-gray-100 transition duration-300">
+                    Mulai Tur Virtual
+                </a>
+            </div>
+        </section>
+
+        <!-- 2. Pengenalan BIDER & Ruang Diskusi -->
+        <section id="tentang" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <!-- Kolom Kiri: Pengenalan BIDER -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <h2 class="text-3xl font-bold text-pertamina-blue mb-6">Introduction to BIDER</h2>
+                        <p class="text-lg text-gray-700 mb-4">
+                            BIDER merupakan laboratorium riset unggulan di bawah Fakultas Ekonomi dan Bisnis (FEB) Universitas Pertamina.
+                        </p>
+                        <p class="text-gray-600 mb-6">Kami berfokus pada:</p>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-pertamina-red flex-shrink-0 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>Penelitian terapan di bidang ekonomi dan bisnis.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-pertamina-red flex-shrink-0 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>Pengembangan inovasi berbasis data untuk menjawab tantangan industri.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-pertamina-red flex-shrink-0 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>Mendukung kegiatan akademik dan pembelajaran berbasis riset bagi mahasiswa.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Kolom Kanan: Ruang Diskusi -->
+                    <div class="bg-gray-100 p-8 rounded-xl border border-gray-200">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-4">Fasilitas Awal: Ruang Diskusi Mahasiswa</h3>
+                        <p class="text-gray-600 mb-4">Kapasitas: <strong>40 orang</strong></p>
+                        <p class="text-gray-600 mb-4">
+                            Ruang ini kami dedikasikan untuk mendukung kolaborasi, kreativitas, dan interaksi antar mahasiswa FEB.
+                        </p>
+                        <p class="text-gray-600 font-medium">Umumnya digunakan untuk:</p>
+                        <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                            <li>Rapat organisasi kemahasiswaan</li>
+                            <li>Pengerjaan tugas kelompok</li>
+                            <li>Pelaksanaan mini workshop</li>
+                            <li>Belajar mandiri atau diskusi santai</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Pengenalan Tim -->
+                <div class="mt-20">
+                    <h2 class="text-3xl font-bold text-center text-pertamina-blue mb-10">Tim Profesional BIDER</h2>
+                    <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                        <!-- Card Kepala Lab -->
+                        <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                            <img src="https://placehold.co/100x100/e2e8f0/64748b?text=Foto" alt="[Foto Ibu Nanda]" class="w-24 h-24 rounded-full mx-auto mb-4 bg-gray-200">
+                            <h4 class="text-xl font-semibold text-gray-900">Ibu Nanda R. Nurdianto</h4>
+                            <p class="text-pertamina-blue font-medium mb-2">Kepala Laboratorium</p>
+                            <p class="text-sm text-gray-600">
+                                Dosen program studi Ekonomi yang aktif dalam penelitian ekonomi terapan dan pengembangan riset mahasiswa.
+                            </p>
+                        </div>
+                        <!-- Card Asisten Lab -->
+                        <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                            <img src="https://placehold.co/100x100/e2e8f0/64748b?text=Foto" alt="[Foto Mas Ito]" class="w-24 h-24 rounded-full mx-auto mb-4 bg-gray-200">
+                            <h4 class="text-xl font-semibold text-gray-900">Mas Ito</h4>
+                            <p class="text-pertamina-blue font-medium mb-2">Asisten Laboratorium</p>
+                            <p class="text-sm text-gray-600">
+                                Bertugas mengelola operasional harian, fasilitas, dan mendampingi mahasiswa dalam penggunaan database serta administrasi riset.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Lab Tour / Fasilitas Utama -->
+        <section id="fasilitas" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <!-- Kolom Kiri: Gambar -->
+                    <div>
+                        <img src="https://placehold.co/600x400/e2e8f0/64748b?text=Ruang+Komputer+BIDER" alt="[Foto Ruang Komputer BIDER]" class="rounded-lg shadow-xl w-full">
+                    </div>
+                    
+                    <!-- Kolom Kanan: Deskripsi -->
+                    <div>
+                        <h2 class="text-3xl font-bold text-pertamina-blue mb-6">Tur Laboratorium: Ruang Komputer</h2>
+                        <p class="text-lg text-gray-700 mb-4">
+                            Fasilitas inti kami adalah ruang komputer berkapasitas <strong>30 unit</strong> yang dirancang untuk analisis data dan penelitian.
+                        </p>
+                        <p class="text-gray-600 mb-4">Mahasiswa memanfaatkan ruang ini untuk:</p>
+                        <ul class="list-disc list-inside text-gray-600 mb-6 space-y-1">
+                            <li>Mengerjakan tugas kuliah dan analisis data</li>
+                            <li>Mengakses software statistik (SPSS, Stata, eViews, R, dsb)</li>
+                            <li>Menyusun penelitian, proposal, dan skripsi</li>
+                        </ul>
+                        
+                        <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-pertamina-red">
+                            <h4 class="text-xl font-semibold text-gray-900 mb-2">Keunggulan Utama: Database CEIC</h4>
+                            <p class="text-gray-600">
+                                Seluruh komputer terintegrasi dengan <strong>Database CEIC</strong>, salah satu sumber data ekonomi dan sosial terlengkap di dunia. Mahasiswa dapat mengakses data makro ekonomi, keuangan, energi, dan pembangunan antar negara secara langsung.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Showcase Karya Mahasiswa -->
+        <section id="showcase" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center text-pertamina-blue mb-12">Showcase Karya Mahasiswa BIDER</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Item 1 -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                        <svg class="w-12 h-12 text-pertamina-blue mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2a4 4 0 00-4-4H3V9a4 4 0 004-4h2a4 4 0 004 4v2m-6 4h12a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm10-10V5a2 2 0 00-2-2H9a2 2 0 00-2 2v2"></path></svg>
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">Poster & Publikasi Ilmiah</h4>
+                        <p class="text-gray-600 text-sm">Hasil riset mahasiswa yang dipublikasikan dan dipresentasikan dalam konferensi.</p>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                        <svg class="w-12 h-12 text-pertamina-blue mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"></path></svg>
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">Laporan Riset & Proyek Dosen</h4>
+                        <p class="text-gray-600 text-sm">Keterlibatan mahasiswa dalam proyek kolaborasi penelitian bersama dosen FEB.</p>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                        <svg class="w-12 h-12 text-pertamina-blue mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0c1.657 0 3-.895 3-2s-1.343-2-3-2-3-.895-3-2 1.343-2 3-2m0 0c-1.11 0-2.08-.402-2.599-1M12 8V7m0 1v8m0 0c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7"></path></svg>
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">Inovasi Bisnis & Startup</h4>
+                        <p class="text-gray-600 text-sm">Pengembangan ide-ide bisnis dan prototipe startup yang diinkubasi di laboratorium.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Penutup / Kunjungan -->
+        <section id="kunjungan" class="py-20 bg-pertamina-blue text-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold mb-6">Tertarik Mengadakan Study Tour?</h2>
+                <p class="text-lg text-gray-200 max-w-3xl mx-auto mb-8">
+                    Kami menyambut kunjungan dari sekolah, universitas, dan institusi lain untuk mengenal lebih dekat fasilitas dan kegiatan di Laboratorium BIDER.
+                </p>
+                
+                <div class="max-w-4xl mx-auto bg-white text-gray-800 rounded-lg shadow-xl p-8">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-6">Apa yang Kami Siapkan untuk Kunjungan Anda:</h3>
+                    <div class="grid md:grid-cols-3 gap-6 text-left">
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h5 class="font-semibold text-pertamina-blue">Presentasi Profil FEB</h5>
+                            <p class="text-sm text-gray-600">Pengenalan Fakultas Ekonomi dan Bisnis secara komprehensif melalui tayangan profil.</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h5 class="font-semibold text-pertamina-blue">Brosur Program Studi</h5>
+                            <p class="text-sm text-gray-600">Informasi detail mengenai program studi Ekonomi (EC) dan Manajemen (MN).</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h5 class="font-semibold text-pertamina-blue">Merchandise Eksklusif</h5>
+                            <p class="text-sm text-gray-600">Cinderamata menarik dari BIDER dan FEB (sesuai ketersediaan).</p>
+                        </div>
+                    </div>
+                    <a href="mailto:bider@universitaspertamina.ac.id?subject=Permintaan%20Jadwal%20Study%20Tour%20BIDER" class="mt-8 inline-block bg-pertamina-red text-white font-semibold py-3 px-8 rounded-lg shadow-lg hover:bg-red-700 transition duration-300">
+                        Atur Jadwal Kunjungan
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-10">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Laboratorium BIDER - Fakultas Ekonomi dan Bisnis, Universitas Pertamina.</p>
+            <p class="text-sm mt-2">Seluruh hak cipta dilindungi.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
